@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aitasker_mcp_server للغة APL
 
 مكتبة aitasker_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aitasker_mcp_server`.
